@@ -1,0 +1,201 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "freight-recon-assist-1.0.0-mvp",
+  "documentNamespace": "https://freight-recon-assist.app.workbuddy.host/sbom/spdx/freight-recon-assist-1.0.0-mvp-20261217",
+  "creationInfo": {
+    "created": "2026-12-17T06:00:00Z",
+    "creators": ["Person: 俞章喆 (f25016237)", "Tool: manual-inventory-1.0"],
+    "licenseListVersion": "3.23",
+    "comment": "SBOM for 运费对账只读辅助智能体 (FREIGHT-RECON-ASSIST) MVP. 手工盘点 + pip 实测版本生成。"
+  },
+  "packages": [
+    {
+      "name": "freight-recon-assist",
+      "SPDXID": "SPDXRef-Package-App",
+      "versionInfo": "1.0.0-mvp",
+      "supplier": "Person: 俞章喆 (f25016237)",
+      "downloadLocation": "https://github.com/yuzhangzhe/FDE",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {"referenceCategory": "SECURITY", "referenceType": "url", "referenceLocator": "https://freight-recon-assist.app.workbuddy.host/?sharecode=PVGNGXPVSQ"}
+      ],
+      "comment": "主应用：运费对账只读辅助智能体（FastAPI 后端 + 静态前端）"
+    },
+    {
+      "name": "python",
+      "SPDXID": "SPDXRef-Package-python",
+      "versionInfo": "3.12.4",
+      "supplier": "Organization: Python Software Foundation",
+      "downloadLocation": "https://www.python.org/downloads/source/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "PSF-2.0",
+      "licenseDeclared": "PSF-2.0",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "name": "fastapi",
+      "SPDXID": "SPDXRef-Package-fastapi",
+      "versionInfo": "0.136.1",
+      "supplier": "Organization: FastAPI Project",
+      "downloadLocation": "https://pypi.org/project/fastapi/0.136.1/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "comment": "Web 框架（运行时依赖）"
+    },
+    {
+      "name": "uvicorn",
+      "SPDXID": "SPDXRef-Package-uvicorn",
+      "versionInfo": "0.46.0",
+      "supplier": "Organization: Uvicorn Project",
+      "downloadLocation": "https://pypi.org/project/uvicorn/0.46.0/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "comment": "ASGI 服务器（运行时依赖）"
+    },
+    {
+      "name": "pyyaml",
+      "SPDXID": "SPDXRef-Package-pyyaml",
+      "versionInfo": "6.0.3",
+      "supplier": "Organization: PyYAML Maintainers",
+      "downloadLocation": "https://pypi.org/project/PyYAML/6.0.3/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "comment": "config.yaml 解析（运行时依赖）"
+    },
+    {
+      "name": "python-multipart",
+      "SPDXID": "SPDXRef-Package-python-multipart",
+      "versionInfo": "0.0.28",
+      "supplier": "Organization: python-multipart Maintainers",
+      "downloadLocation": "https://pypi.org/project/python-multipart/0.0.28/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "表单/文件上传解析（运行时依赖）"
+    },
+    {
+      "name": "pydantic",
+      "SPDXID": "SPDXRef-Package-pydantic",
+      "versionInfo": "2.13.4",
+      "supplier": "Organization: Pydantic Services Inc.",
+      "downloadLocation": "https://pypi.org/project/pydantic/2.13.4/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "comment": "请求体校验（fastapi 传递依赖）"
+    },
+    {
+      "name": "langchain",
+      "SPDXID": "SPDXRef-Package-langchain",
+      "versionInfo": "1.5.2",
+      "supplier": "Organization: LangChain Inc.",
+      "downloadLocation": "https://pypi.org/project/langchain/1.5.2/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "comment": "课堂实践模块（f25016237-俞章喆-01-LangChain）"
+    },
+    {
+      "name": "langchain-deepseek",
+      "SPDXID": "SPDXRef-Package-langchain-deepseek",
+      "versionInfo": "1.2.1",
+      "supplier": "Organization: LangChain Inc.",
+      "downloadLocation": "https://pypi.org/project/langchain-deepseek/1.2.1/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "comment": "DeepSeek 模型接入（课堂实践模块）"
+    },
+    {
+      "name": "python-dotenv",
+      "SPDXID": "SPDXRef-Package-python-dotenv",
+      "versionInfo": "1.2.4",
+      "supplier": "Organization: python-dotenv Maintainers",
+      "downloadLocation": "https://pypi.org/project/python-dotenv/1.2.4/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "comment": ".env 环境变量加载（课堂实践模块）"
+    },
+    {
+      "name": "ollama",
+      "SPDXID": "SPDXRef-Package-ollama",
+      "versionInfo": "0.40.19",
+      "supplier": "Organization: Ollama",
+      "downloadLocation": "https://ollama.com/download",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "comment": "本地大模型推理服务（可选组件，部署机）"
+    },
+    {
+      "name": "qwen3.5:0.8b",
+      "SPDXID": "SPDXRef-Package-qwen3.5",
+      "versionInfo": "0.8b (digest f3817196d142)",
+      "supplier": "Organization: Alibaba Qwen Team",
+      "downloadLocation": "https://ollama.com/library/qwen3.5:0.8b",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "comment": "本地推理模型（约 1.0 GB）"
+    },
+    {
+      "name": "deepseek-api",
+      "SPDXID": "SPDXRef-Package-deepseek-api",
+      "versionInfo": "cloud service (model: deepseek-chat)",
+      "supplier": "Organization: DeepSeek",
+      "downloadLocation": "https://api.deepseek.com/v1/chat/completions",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "云端大模型服务（外部服务依赖，密钥经环境变量注入）"
+    },
+    {
+      "name": "openresty-gateway",
+      "SPDXID": "SPDXRef-Package-gateway",
+      "versionInfo": "unspecified",
+      "supplier": "Organization: workbuddy.host 平台",
+      "downloadLocation": "https://freight-recon-assist.app.workbuddy.host",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "公网接入网关（HTTPS 终止 + sharecode 访问控制，平台托管）"
+    }
+  ],
+  "relationships": [
+    {"spdxElementId": "SPDXRef-DOCUMENT", "relatedSpdxElement": "SPDXRef-Package-App", "relationshipType": "DESCRIBES"},
+    {"spdxElementId": "SPDXRef-Package-App", "relatedSpdxElement": "SPDXRef-Package-python", "relationshipType": "DEPENDS_ON"},
+    {"spdxElementId": "SPDXRef-Package-App", "relatedSpdxElement": "SPDXRef-Package-fastapi", "relationshipType": "DEPENDS_ON"},
+    {"spdxElementId": "SPDXRef-Package-App", "relatedSpdxElement": "SPDXRef-Package-uvicorn", "relationshipType": "DEPENDS_ON"},
+    {"spdxElementId": "SPDXRef-Package-App", "relatedSpdxElement": "SPDXRef-Package-pyyaml", "relationshipType": "DEPENDS_ON"},
+    {"spdxElementId": "SPDXRef-Package-App", "relatedSpdxElement": "SPDXRef-Package-python-multipart", "relationshipType": "DEPENDS_ON"},
+    {"spdxElementId": "SPDXRef-Package-fastapi", "relatedSpdxElement": "SPDXRef-Package-pydantic", "relationshipType": "DEPENDS_ON"},
+    {"spdxElementId": "SPDXRef-Package-App", "relatedSpdxElement": "SPDXRef-Package-langchain", "relationshipType": "DEPENDS_ON"},
+    {"spdxElementId": "SPDXRef-Package-App", "relatedSpdxElement": "SPDXRef-Package-langchain-deepseek", "relationshipType": "DEPENDS_ON"},
+    {"spdxElementId": "SPDXRef-Package-App", "relatedSpdxElement": "SPDXRef-Package-python-dotenv", "relationshipType": "DEPENDS_ON"},
+    {"spdxElementId": "SPDXRef-Package-App", "relatedSpdxElement": "SPDXRef-Package-ollama", "relationshipType": "OPTIONAL_DEPENDENCY_OF"},
+    {"spdxElementId": "SPDXRef-Package-App", "relatedSpdxElement": "SPDXRef-Package-qwen3.5", "relationshipType": "OPTIONAL_DEPENDENCY_OF"},
+    {"spdxElementId": "SPDXRef-Package-App", "relatedSpdxElement": "SPDXRef-Package-deepseek-api", "relationshipType": "OPTIONAL_DEPENDENCY_OF"},
+    {"spdxElementId": "SPDXRef-Package-App", "relatedSpdxElement": "SPDXRef-Package-gateway", "relationshipType": "DEPENDS_ON"}
+  ]
+}
